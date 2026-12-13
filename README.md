@@ -7,5 +7,7 @@ There are three different languages to customize simulations:
 - C#: standard C# code can be executed at various hookpoints
 - Python:  standard Python code can be executed at various hookpoints
 
+Compiled C# plug-ins can be shipped as a single `.dbplugin` package and installed from the Plugin Manager; see [Packaging a plug-in as a .dbplugin](plugins/packaging.md).
+
 More on scripting can be found in DesignBuilder help page:
 https://designbuilder.co.uk/helpv7.0/#Scripting.htm
