@@ -34,6 +34,10 @@ To add a script to your DesignBuilder model:
 
 > **Note:** If you have multiple active scripts and plugins implemented at the same hook, DesignBuilder will pass control in the following order: all scripts in the order they appear in the Script Manager, followed by all plugins in alphabetical order of the plugin’s assembly name.
 
+## Packaging plug-ins
+
+Compiled C# plug-ins can be shipped as a single `.dbplugin` package and installed from the Plugin Manager. See [Packaging a plug-in as a .dbplugin](plugins/packaging.md).
+
 ## Technical References
 
 1. [DesignBuilder Extensibility User Guide](https://designbuilder.co.uk/helpv2025.1/#Extensibility.htm)  
